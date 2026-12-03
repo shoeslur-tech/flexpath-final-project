@@ -1,5 +1,74 @@
 # flexpath-final-project
 
+## GameVault
+
+## Project Description
+
+Personal video game library and collection management application for any video game enthusiast
+
+## Features
+
+Game and collection CRUD, visibility, search, sorting, membership and administrator permissions
+- Create, edit and delete video games.
+- Create and manage collections.
+- Add and remove games from collections.
+- Public and private visibility.
+- Search and sorting.
+- User authentication and administrator permissions.
+
+## Technologies
+
+Java 17, Spring Boot, React, MySQL, Maven, Vite, Bootstrap, Spring Security, JUnit, Mockito, Jest
+
+## Prerequisites
+
+- Java JDK 17
+- Apache Maven
+- Node.js and npm
+- MySQL Server
+- MySQL Workbench
+
+## Database Setup
+
+1. Open MySQL Workbench.
+2. Connect to your local MySQL server.
+3. Open database/create-database.sql.
+4. Execute the SQL script. (Rerunning the script will reset existing project data)
+
+## Backend Setup
+
+Configure your MySQL credentials in: backend/src/main/resources/application.properties
+From the project root run: 
+```bash
+cd backend
+mvn spring-boot:run
+```
+
+The backend runs on http://localhost:8080
+
+## Frontend Setup
+
+Open a separate terminal from the project root and run:
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Navigate to http://localhost:5173
+
+## Demo Accounts
+
+Username: admin, Password: admin, Role: Administrator
+Username: user,  Password: admin, Role: Regular User
+
+## Unit Testing
+
+Backend: from the backend directory run ```mvn test```  (Backend line coverage: 53.3%)
+Frontend: from the frontend directory run ```npm test``` (Frontend line coverage: 50.34%)
+
+
+
 ## Overview
 
 This is the final project for the FlexPath program.  The project is a full-stack application that will allow users to create, curate, and retrieve items and groupings of items.  The application includes a SQL database, a backend RESTful API built with Spring Boot and a frontend application built with React.
